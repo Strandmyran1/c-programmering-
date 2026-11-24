@@ -25,20 +25,17 @@ double Pow (double num1, double num2){
     return pow(num1,num2);
 }
 
-double Avg (double num1, double num2){
-    return (num1+num2)/2;
-}
-
 int main() {
 
     double num1, num2, result;
-    char operator;
+    char operator = '0';
 
-printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \n Enter an option:");
-scanf("%c", &operator);
+while (operator != '8') {
 
-while (operator != 8){
-    switch (operator){
+printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \nEnter an option:");
+scanf(" %c", &operator);
+
+switch (operator){
         case '1':
         printf("Enter two numbers: ");
         scanf("%lf %lf", &num1, &num2);
@@ -50,14 +47,14 @@ while (operator != 8){
         printf("Enter two numbers: ");
         scanf("%lf %lf", &num1, &num2);
         result = Sub (num1, num2);
-        printf("Result: %lf\n", result);
+        printf("Result of subtraction: %lf\n", result);
         break;
         
         case '3':
         printf("Enter two numbers: ");
         scanf("%lf %lf", &num1, &num2);
         result = Mul (num1, num2);
-        printf("Result: %lf\n", result);
+        printf("Result of multiplication: %lf\n", result);
         break;
 
         case '4':
@@ -65,7 +62,7 @@ while (operator != 8){
         scanf("%lf %lf", &num1, &num2);
         if (num2 != 0) {
             result = Div (num1, num2);
-            printf("Result: %lf\n", result);
+            printf("Result of division: %lf\n", result);
         } else {
             printf("You can not divide by zero\n"); 
         }
@@ -75,14 +72,14 @@ while (operator != 8){
         printf("Enter one number: ");
         scanf("%lf", &num1);
         result = Sqr (num1);
-        printf("Result: %lf\n", result);
+        printf("Result of square root: %lf\n", result);
         break;
     
         case '6':
         printf("Enter two numbers: ");
         scanf("%lf %lf", &num1, &num2);
         result = Pow (num1, num2);
-        printf("Result: %lf\n", result);
+        printf("Result of power: %lf\n", result);
         break;
 
         case '7': {
@@ -94,14 +91,14 @@ while (operator != 8){
         scanf("%d", &n);
         
         for (int a = 0; a < n; a++) {
-            printf("Enter a number: %d", a + 1);
+            printf("Enter a number %d: ", a + 1);
             scanf("%lf", &currentNum);
         
             sum = sum + currentNum;
         }
         if (n>0) {
             double Avg = sum / n;
-            printf("The avarge is: %lf\n", Avg);    
+            printf("The average is: %lf\n", Avg);    
         }
         else {
             printf("Invalid. \n");
@@ -110,10 +107,12 @@ while (operator != 8){
         }
         case '8':
         printf("Exiting.\n");
-        break;
+        return 0;
+
         default:
         printf("Invalid option. Please try again.\n");
         break;
     }
-} 
+    }
+    return 0;
 }   
