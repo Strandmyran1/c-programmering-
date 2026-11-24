@@ -34,7 +34,7 @@ int main() {
     double num1, num2, result;
     char operator;
 
-printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \n Enter an option: ");
+printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \n Enter an option:");
 scanf("%c", &operator);
 
 while (operator != 8){
