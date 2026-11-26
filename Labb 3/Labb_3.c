@@ -71,10 +71,14 @@ switch (operator){
         case '5':
         printf("Enter one number: ");
         scanf("%lf", &num1);
-        result = Sqr (num1);
-        printf("Result of square root: %lf\n", result);
+        if (num1 < 0) {
+            printf("You can not take the square root of a negative number\n");
+        } else {
+            result = Sqr (num1);
+            printf("Result of square root: %lf\n", result);
+        }
         break;
-    
+
         case '6':
         printf("Enter two numbers: ");
         scanf("%lf %lf", &num1, &num2);
