@@ -36,8 +36,9 @@ int main()
 
     double num1, num2, result;
     char operator = '0';
+    int exit = 0;
 
-    while (operator != '8') 
+    while (exit == 0) 
     {
 
         printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \nEnter an option:");
@@ -129,8 +130,8 @@ int main()
                 break;
             }
             case '8':
+                exit = 1;
                 printf("Exiting.\n");
-                //return 0;
                 break;
 
             default:
