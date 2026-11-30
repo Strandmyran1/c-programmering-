@@ -131,6 +131,7 @@ int main()
             case '8':
                 printf("Exiting.\n");
                 //return 0;
+                break;
 
             default:
                 printf("Invalid option. Please try again.\n");
@@ -139,4 +140,4 @@ int main()
         }
     }
     return 0;
-}   
+}    
