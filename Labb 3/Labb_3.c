@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <math.h>
+#include <stdbool.h>
 
 double Sum (double num1, double num2)
 {
@@ -36,9 +37,9 @@ int main()
 
     double num1, num2, result;
     char operator = '0';
-    int exit = 0;
+    bool exit = false;
 
-    while (exit == 0) 
+    while (exit == false) 
     {
 
         printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \nEnter an option:");
@@ -130,7 +131,7 @@ int main()
                 break;
             }
             case '8':
-                exit = 1;
+                exit = true;
                 printf("Exiting.\n");
                 break;
 
