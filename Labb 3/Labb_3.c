@@ -39,7 +39,7 @@ int main()
     char operator = '0';
     bool exit = false;
 
-    while (exit == false) 
+    do
     {
 
         printf("1. Sum \n2. Sub \n3. Mul \n4. Div \n5. Sqr \n6. Pow \n7. Avg \n8. Exit \nEnter an option:");
@@ -140,6 +140,6 @@ int main()
                 break;
             
         }
-    }
+    } while (exit == false); 
     return 0;
 }    
