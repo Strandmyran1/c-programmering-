@@ -85,7 +85,7 @@ int main()
             case '5':
                 printf("Enter one number: ");
                 scanf("%lf", &num1);
-                if (num1 < 0) 
+                if (num1 <= 0) 
                 {
                     printf("You can not take the square root of a negative number\n");
                 } 
@@ -143,4 +143,3 @@ int main()
     } while (exit == false); 
     return 0;
 }
-    
