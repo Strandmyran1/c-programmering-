@@ -16,5 +16,3 @@ int main() {
         printf("Summan blir %d\n", summa);
     }
 }
-
-
